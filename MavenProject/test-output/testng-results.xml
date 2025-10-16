@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" ignored="0" total="1" passed="1">
+  <reporter-output>
+  </reporter-output>
+  <suite name="Default suite" duration-ms="5988" started-at="2025-06-19T17:15:29Z" finished-at="2025-06-19T17:15:35Z">
+    <groups>
+    </groups>
+    <test name="Default test" duration-ms="5988" started-at="2025-06-19T17:15:29Z" finished-at="2025-06-19T17:15:35Z">
+      <class name="com.sampleApplication.test.TC_Get_Method">
+        <test-method status="PASS" signature="test1()[pri:0, instance:com.sampleApplication.test.TC_Get_Method@50eac852]" name="test1" duration-ms="5928" started-at="2025-06-19T17:15:29Z" finished-at="2025-06-19T17:15:35Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+      </class> <!-- com.sampleApplication.test.TC_Get_Method -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

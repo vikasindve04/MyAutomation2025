@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite guice-stage="DEVELOPMENT" name="Failed suite [Regression Suite]">
+  <test thread-count="5" name="payment Module(failed)">
+    <classes>
+      <class name="payment.Testing2">
+        <methods>
+          <include name="beforeMethod"/>
+          <include name="afterPaymentModule"/>
+          <include name="test3"/>
+          <include name="afterMethod"/>
+          <include name="beforeclass"/>
+          <include name="afterClass"/>
+          <include name="beforePaymentModule"/>
+        </methods>
+      </class> <!-- payment.Testing2 -->
+    </classes>
+  </test> <!-- payment Module(failed) -->
+</suite> <!-- Failed suite [Regression Suite] -->

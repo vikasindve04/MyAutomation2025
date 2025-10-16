@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite guice-stage="DEVELOPMENT" name="Failed suite [Regression Suite]">
+  <test thread-count="5" name="Payment test cases(failed)">
+    <classes>
+      <class name="payment.Testing2">
+        <methods>
+          <include name="beforeClass"/>
+          <include name="test2"/>
+          <include name="testBeforeMethod"/>
+          <include name="afterClass"/>
+          <include name="testAfterMethod"/>
+        </methods>
+      </class> <!-- payment.Testing2 -->
+    </classes>
+  </test> <!-- Payment test cases(failed) -->
+  <test thread-count="5" name="FundTransfer(failed)">
+    <classes>
+      <class name="fundTransfer.Testing">
+        <methods>
+          <include name="beforeClass"/>
+          <include name="testBeforeMethod"/>
+          <include name="test2"/>
+          <include name="beforeSuit"/>
+          <include name="beforefundTransferModule"/>
+          <include name="afterSuit"/>
+          <include name="testAfterMethod"/>
+          <include name="afterfundTransferModule"/>
+          <include name="afterClass"/>
+        </methods>
+      </class> <!-- fundTransfer.Testing -->
+      <class name="fundTransfer.Testing2">
+        <methods>
+          <include name="testBeforeMethod"/>
+          <include name="beforeClass"/>
+          <include name="test2"/>
+          <include name="afterClass"/>
+          <include name="testAfterMethod"/>
+        </methods>
+      </class> <!-- fundTransfer.Testing2 -->
+    </classes>
+  </test> <!-- FundTransfer(failed) -->
+</suite> <!-- Failed suite [Regression Suite] -->

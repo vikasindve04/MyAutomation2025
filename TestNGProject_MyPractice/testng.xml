@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Regression Suite">
+	<test thread-count="5" name="Payment test cases">
+		<classes>
+			<class name="payment.Testing">
+			<methods>
+				<include name="reverseString"></include>
+			</methods></class>
+			<class name="payment.Testing2" />
+		</classes>
+	</test>
+	<test thread-count="5" name="FundTransfer">
+		<classes>
+			<class name="fundTransfer.Testing" />
+			<class name="fundTransfer.Testing2" />
+		</classes>
+	</test>
+
+	<!-- Test -->
+</suite> <!-- Suite -->

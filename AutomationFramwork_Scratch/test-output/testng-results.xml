@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" ignored="0" total="4" passed="4">
+  <reporter-output>
+  </reporter-output>
+  <suite name="Default suite" duration-ms="15314" started-at="2025-09-24T07:34:59Z" finished-at="2025-09-24T07:35:15Z">
+    <groups>
+    </groups>
+    <test name="Default test" duration-ms="15314" started-at="2025-09-24T07:34:59Z" finished-at="2025-09-24T07:35:15Z">
+      <class name="testScript.Home.TC_HomePage_Validation">
+        <test-method status="PASS" signature="oneTimeSetup()[pri:0, instance:testScript.Home.TC_HomePage_Validation@21de60b4]" name="oneTimeSetup" is-config="true" duration-ms="69" started-at="2025-09-24T07:34:59Z" finished-at="2025-09-24T07:34:59Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- oneTimeSetup -->
+        <test-method status="PASS" signature="setup()[pri:0, instance:testScript.Home.TC_HomePage_Validation@21de60b4]" name="setup" is-config="true" duration-ms="5138" started-at="2025-09-24T07:34:59Z" finished-at="2025-09-24T07:35:05Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method status="PASS" signature="navigate()[pri:0, instance:testScript.Home.TC_HomePage_Validation@21de60b4]" name="navigate" is-config="true" duration-ms="4993" started-at="2025-09-24T07:35:05Z" finished-at="2025-09-24T07:35:10Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigate -->
+        <test-method status="PASS" signature="testAutomobileLink()[pri:0, instance:testScript.Home.TC_HomePage_Validation@21de60b4]" name="testAutomobileLink" duration-ms="2391" started-at="2025-09-24T07:35:10Z" finished-at="2025-09-24T07:35:12Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAutomobileLink -->
+        <test-method status="PASS" signature="navigate()[pri:0, instance:testScript.Home.TC_HomePage_Validation@21de60b4]" name="navigate" is-config="true" duration-ms="422" started-at="2025-09-24T07:35:12Z" finished-at="2025-09-24T07:35:12Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigate -->
+        <test-method status="PASS" signature="testCamperLink()[pri:0, instance:testScript.Home.TC_HomePage_Validation@21de60b4]" name="testCamperLink" duration-ms="952" started-at="2025-09-24T07:35:12Z" finished-at="2025-09-24T07:35:13Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCamperLink -->
+        <test-method status="PASS" signature="navigate()[pri:0, instance:testScript.Home.TC_HomePage_Validation@21de60b4]" name="navigate" is-config="true" duration-ms="387" started-at="2025-09-24T07:35:13Z" finished-at="2025-09-24T07:35:14Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigate -->
+        <test-method status="PASS" signature="testMotorcycleLink()[pri:0, instance:testScript.Home.TC_HomePage_Validation@21de60b4]" name="testMotorcycleLink" duration-ms="2" started-at="2025-09-24T07:35:14Z" finished-at="2025-09-24T07:35:14Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMotorcycleLink -->
+        <test-method status="PASS" signature="navigate()[pri:0, instance:testScript.Home.TC_HomePage_Validation@21de60b4]" name="navigate" is-config="true" duration-ms="492" started-at="2025-09-24T07:35:14Z" finished-at="2025-09-24T07:35:14Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigate -->
+        <test-method status="PASS" signature="testTruckLink()[pri:0, instance:testScript.Home.TC_HomePage_Validation@21de60b4]" name="testTruckLink" duration-ms="2" started-at="2025-09-24T07:35:14Z" finished-at="2025-09-24T07:35:14Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTruckLink -->
+        <test-method status="PASS" signature="tearDown()[pri:0, instance:testScript.Home.TC_HomePage_Validation@21de60b4]" name="tearDown" is-config="true" duration-ms="447" started-at="2025-09-24T07:35:14Z" finished-at="2025-09-24T07:35:15Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method status="PASS" signature="oneTimeTearDown()[pri:0, instance:testScript.Home.TC_HomePage_Validation@21de60b4]" name="oneTimeTearDown" is-config="true" duration-ms="0" started-at="2025-09-24T07:35:15Z" finished-at="2025-09-24T07:35:15Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- oneTimeTearDown -->
+      </class> <!-- testScript.Home.TC_HomePage_Validation -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
